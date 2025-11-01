@@ -200,6 +200,7 @@ public class PracticeTest {
 
     @Test
     void testSecondLargest() {
+        // Arrange
         HashMap<Integer, String> map = new HashMap<>();
         map.put(1, "a");
         map.put(2, "b");
@@ -207,9 +208,36 @@ public class PracticeTest {
         map.put(4, "d");
         map.put(5, "e");
 
+        // Act 
         int actual = Practice.secondLargest(map);
 
+        // Assert
         assertEquals(4, actual);
+    }
+
+    @Test
+    void testSecondLargestOneKey() {
+        // Arrange
+        HashMap<Integer, String> map = new HashMap<>();
+        map.put(1, "a");
+
+        // Act
+        int actual = Practice.secondLargest(map);
+
+        //Assert
+        assertEquals(-1, actual);
+    }
+
+    @Test
+    void testSecondLargestEmptyMap() {
+        // Arrange
+        HashMap<Integer, String> map = new HashMap<>();
+
+        // Act
+        int actual = Practice.secondLargest(map);
+
+        //Assert
+        assertEquals(-1, actual);
     }
 }
 

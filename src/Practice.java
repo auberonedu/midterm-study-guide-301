@@ -95,6 +95,9 @@ public class Practice {
      */
 
      public static int secondLargest(HashMap<Integer, String> map) {
+        if (map.size() < 2) {
+            return -1;
+        }
         List<Integer> keys = new ArrayList<>(map.keySet());
 
         Collections.sort(keys);
